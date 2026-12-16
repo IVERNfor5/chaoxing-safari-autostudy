@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+*.out
+*.stop
+shuake_state.json
+shuake_bg_state.json
+shuake_state*.json
+shuake_bg_state*.json
+.DS_Store
